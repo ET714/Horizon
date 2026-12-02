@@ -1,0 +1,31 @@
+json
+{
+  "ai": {
+    "provider": "Deepseek",
+    "model": "deepseek-v4-pro",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "languages": ["zh"]
+  },
+  "sources": {
+    "rss": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "profile": "tech-news"
+      }
+    ]
+  },
+  "processing": {
+    "profiles_dir": "profiles",
+    "default_profile": "tech-news",
+    "profile_settings": {
+      "tech-news": {
+        "threshold": 0.0,
+        "topic_dedup": true
+      }
+    }
+  },
+  "digest": {
+    "max_items": 5
+  }
+}
