@@ -24,7 +24,13 @@ jobs:
       - name: Generate briefing
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-        run: uv run horizon --hours 168 --log-level INFO
+        run: |
+          if [ -z "${DEEPSEEK_API_KEY:-}" ]; then
+            echo "::error::DEEPSEEK_API_KEY was not passed to this step."
+            exit 1
+          fi
+          echo "DEEPSEEK_API_KEY is present."
+          uv run horizon --hours 168 --log-level INFO
 
       - name: Upload briefing
         uses: actions/upload-artifact@v4
