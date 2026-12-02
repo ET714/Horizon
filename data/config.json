@@ -7,11 +7,100 @@
   },
   "sources": {
     "rss": [
-      {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/atom/everything/",
-        "profile": "tech-news"
-      }
+      {"name": "美内政纸媒｜WSJ — U.S. News", "url": "https://feeds.content.dowjones.io/public/rss/RSSUSnews"},
+      {"name": "美内政纸媒｜Newsmax — Newsfront", "url": "https://www.newsmax.com/rss/Newsfront/16/"},
+      {"name": "美内政纸媒｜NYT — Business", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
+      {"name": "美内政纸媒｜NYT — Science", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml"},
+      {"name": "美内政纸媒｜CNBC — U.S. Top News", "url": "https://rsshub.app/cnbc/rss"},
+      {"name": "美内政纸媒｜WSJ — Politics", "url": "https://feeds.content.dowjones.io/public/rss/socialpoliticsfeed"},
+      {"name": "美内政纸媒｜The Washington Post — National", "url": "https://rsshub.app/washingtonpost/app/national"},
+      {"name": "美内政纸媒｜WSJ — Markets", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"},
+
+      {"name": "美外交纸媒｜白宫新闻", "url": "https://rsshub.app/whitehouse/news"},
+      {"name": "美外交纸媒｜NYT — World", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"},
+      {"name": "美外交纸媒｜The Washington Post — World", "url": "https://feeds.washingtonpost.com/rss/world"},
+      {"name": "美外交纸媒｜Financial Times — International", "url": "https://www.ft.com/rss/home/international"},
+      {"name": "美外交纸媒｜CNBC — International", "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html"},
+      {"name": "美外交纸媒｜POLITICO Europe", "url": "https://www.politico.eu/feed/"},
+      {"name": "美外交纸媒｜WSJ — World News", "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"},
+
+      {"name": "中东媒体｜Al-Monitor", "url": "https://www.al-monitor.com/rss"},
+      {"name": "中东媒体｜Middle East Monitor", "url": "https://www.middleeastmonitor.com/feed/"},
+      {"name": "中东媒体｜Iran News Update", "url": "https://irannewsupdate.com/feed/"},
+      {"name": "中东媒体｜Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml"},
+      {"name": "中东媒体｜Drop Site News", "url": "https://www.dropsitenews.com/feed"},
+      {"name": "文章·未分组｜Capital & Empire", "url": "https://capitalandempire.com/feed"},
+
+      {"name": "分析评论｜Foreign Affairs", "url": "https://rsshub.app/foreignaffairs/rss"},
+      {"name": "分析评论｜经济学人最新报道", "url": "https://economistnew.buzzing.cc/feed.xml"},
+      {"name": "分析评论｜金融时报（Buzzing）", "url": "https://ft.buzzing.cc/feed.xml"},
+      {"name": "分析评论｜The Atlantic", "url": "https://www.theatlantic.com/feed/all/"},
+      {"name": "分析评论｜Foreign Policy", "url": "https://foreignpolicy.com/feed/"},
+      {"name": "分析评论｜The Diplomat", "url": "https://thediplomat.com/feed/"},
+      {"name": "分析评论｜兔主席的微博", "url": "https://rsshub.app/weibo/user/1221171697"},
+      {"name": "分析评论｜爱思想 — 国际关系时评", "url": "https://rsshub.app/aisixiang/column/8"},
+      {"name": "分析评论｜爱思想 — 国际政治经济学", "url": "https://rsshub.app/aisixiang/column/767"},
+      {"name": "分析评论｜Project Syndicate", "url": "https://www.project-syndicate.org/rss"},
+      {"name": "分析评论｜The Washington Post — Opinions", "url": "https://rsshub.app/washingtonpost/app/opinions"},
+
+      {"name": "官方表态｜中国驻美国大使馆 — 大使活动", "url": "https://rsshub.app/rsshub/transform/html/https%3A%2F%2Fus.china-embassy.gov.cn%2Fdshd%2F/title%3D%09%E4%B8%AD%E5%9B%BD%E9%A9%BB%E7%BE%8E%E5%9B%BD%E5%A4%A7%E4%BD%BF%E9%A6%86%EF%BC%8D%E5%A4%A7%E4%BD%BF%E6%B4%BB%E5%8A%A8%26item%3Da%5Bhref*%3D%22%2Ft20%22%5D%5Bhref%24%3D%22.htm%22%5D%26itemTitleAttr%3D%09href"},
+      {"name": "官方表态｜CCTV 新闻联播", "url": "https://rsshub.app/cctv/xwlb"},
+      {"name": "官方表态｜中国外交部 — 领导人活动", "url": "https://rsshub.app/gov/mfa/wjdt/gjldrhd"},
+      {"name": "官方表态｜中国外交部 — 例行记者会", "url": "https://rsshub.app/gov/mfa/wjdt/fyrbt"},
+      {"name": "官方表态｜求是杂志", "url": "https://rsshub.app/qstheory/magazine/qs"},
+
+      {"name": "先看事实｜AP — Top News", "url": "https://rsshub.app/apnews/mobile"},
+      {"name": "先看事实｜Fox News — World", "url": "https://www.foxnews.com/rss.xml?category=world"},
+      {"name": "先看事实｜NYT — Top Stories", "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"},
+      {"name": "先看事实｜Axios", "url": "https://api.axios.com/feed/"},
+      {"name": "先看事实｜NBC News — Top Stories", "url": "https://feeds.nbcnews.com/nbcnews/public/news"},
+      {"name": "先看事实｜The Hill", "url": "https://thehill.com/feed/?feed=partnerfeed-news-feed&format=rss"},
+
+      {"name": "书单｜Penguin Random House — Articles", "url": "https://rsshub.app/penguin-random-house/articles"},
+      {"name": "书单｜豆瓣最受欢迎的书评", "url": "https://www.douban.com/feed/review/book"},
+      {"name": "书单｜Penguin Random House — Book Lists", "url": "https://rsshub.app/penguin-random-house/the-read-down"},
+
+      {"name": "智库｜CSIS — China", "url": "https://rss.app/feeds/Q0Jq8tfgrfc2oGN6.xml"},
+      {"name": "智库｜Stimson Center", "url": "https://www.stimson.org/feed/"},
+      {"name": "智库｜CSIS — ChinaPower 播客", "url": "https://feeds.feedburner.com/Chinapower"},
+      {"name": "智库｜Atlantic Council", "url": "https://www.atlanticcouncil.org/feed/"},
+      {"name": "智库｜Carnegie Endowment for International Peace", "url": "https://rss.diffbot.com/rss?url=https%3A%2F%2Fcarnegieendowment.org"},
+
+      {"name": "涉华报道｜CNN — China", "url": "https://rss.app/feeds/YhKWbH5BqJk1jlMn.xml"},
+      {"name": "涉华报道｜Caixin Global — Latest", "url": "https://rsshub.app/caixinglobal/latest"},
+      {"name": "涉华报道｜The Economist — China", "url": "https://www.economist.com/china/rss.xml"},
+
+      {"name": "中文媒体补补漏｜参考消息 — 第一关注", "url": "https://rsshub.app/cankaoxiaoxi"},
+      {"name": "中文媒体补补漏｜联合早报 — 国际即时", "url": "https://plink.anyfeeder.com/zaobao/realtime/world"},
+      {"name": "中文媒体补补漏｜参考消息 — 中国", "url": "https://rsshub.app/cankaoxiaoxi/column/zhongguo"},
+      {"name": "中文媒体补补漏｜联合早报 — 中港台即时", "url": "https://rsshub.app/zaobao/realtime/china"},
+      {"name": "中文媒体补补漏｜联合早报 — 中国新闻", "url": "https://rsshub.app/zaobao/znews/china"},
+      {"name": "中文媒体补补漏｜环球网 — 国际新闻", "url": "https://rsshub.app/huanqiu/news/world"},
+      {"name": "中文媒体补补漏｜参考消息 — 国际", "url": "https://rsshub.app/cankaoxiaoxi/column/gj"},
+      {"name": "中文媒体补补漏｜中央社 CNA — 两岸", "url": "https://rsshub.app/cna/acn"},
+      {"name": "中文媒体补补漏｜法广 RFI — 中文", "url": "https://www.rfi.fr/cn/rss"},
+
+      {"name": "技术｜少数派", "url": "https://rsshub.app/sspai/index"},
+      {"name": "技术｜Epic Games Store — Free Games", "url": "https://rsshub.app/epicgames/freegames/en-US/US"},
+      {"name": "技术｜小众软件", "url": "http://feeds-origin.appinn.com/appinns"},
+      {"name": "技术｜我爱白嫖 — Telegram", "url": "https://rsshub.app/telegram/channel/anranbp"},
+      {"name": "技术｜酷安话题 — 软件推荐", "url": "https://rsshub.rssforever.com/coolapk/huati/%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90"},
+      {"name": "文章·未分组｜電腦玩物", "url": "https://feeds.feedburner.com/playpc"},
+      {"name": "小品文｜The New Yorker", "url": "https://rsshub.app/newyorker/latest"},
+      {"name": "英俄媒体简单看看｜BBC News — Top Stories", "url": "https://rsshub.app/bbc"},
+      {"name": "英俄媒体简单看看｜Sputnik News", "url": "https://rsshub.app/sputniknews"},
+      {"name": "娱乐｜中国新闻周刊 — 国际", "url": "https://rsshub.app/inewsweek/world"},
+      {"name": "娱乐｜天津津门虎 — 相关新闻", "url": "https://rsshub.app/dongqiudi/team_news/50000332"},
+
+      {"name": "社媒·工作英文｜Secretary Marco Rubio — X", "url": "https://rsshub.app/twitter/user/SecRubio"},
+      {"name": "社媒·工作英文｜美国国务院领事局 — X", "url": "https://rsshub.app/twitter/user/travelgov"},
+      {"name": "图片｜Bing 每日壁纸", "url": "https://rsshub.app/bing"},
+      {"name": "视频·重要视频分析｜Mario Nawfal — YouTube", "url": "https://rsshub.app/youtube/user/@MarioNawfal"},
+      {"name": "视频·重要视频分析｜John Mearsheimer — YouTube", "url": "https://rsshub.app/youtube/user/@JohnMearsheimer"},
+      {"name": "视频·重要视频分析｜Robert Pape — YouTube", "url": "https://rsshub.app/youtube/user/@ProfRobertPape"}
+      {"name": "视频·重要视频分析｜Robert Pape — YouTube", "url": "https://rsshub.app/youtube/user/@ProfRobertPape"},
+      {"name": "先看事实｜彭博社最新报道", "url": "https://bbg.buzzing.cc/feed.json"},
+      {"name": "涉华报道｜中国话题", "url": "https://china.buzzing.cc/feed.json"}
     ]
   },
   "processing": {
