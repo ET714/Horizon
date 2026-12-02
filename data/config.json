@@ -1,6 +1,6 @@
 {
   "ai": {
-    "provider": "Deepseek",
+    "provider": "deepseek",
     "model": "deepseek-v4-pro",
     "api_key_env": "DEEPSEEK_API_KEY",
     "languages": ["zh"]
