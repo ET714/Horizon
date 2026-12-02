@@ -2,6 +2,9 @@ name: My Horizon Briefing
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 10 * * *'
+      timezone: 'America/New_York'
 
 permissions:
   contents: read
@@ -9,7 +12,6 @@ permissions:
 jobs:
   briefing:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
 
     steps:
       - name: Get repository files
@@ -29,8 +31,7 @@ jobs:
             echo "::error::DEEPSEEK_API_KEY was not passed to this step."
             exit 1
           fi
-          echo "DEEPSEEK_API_KEY is present."
-          uv run horizon --hours 168 --log-level INFO
+          uv run horizon --hours 12 --log-level INFO
 
       - name: Upload briefing
         uses: actions/upload-artifact@v4
